@@ -1,3 +1,12 @@
+
+# State of this Document
+This documentation is in progress.  Much of the info is included, but the contents are in draft status and also has some gaps. Feel free to join the Discord modding channel to ask me for help during this short period.
+
+I'm NBK_RedSpy on that channel.
+
+https://discord.com/channels/366954835448430592/985852934212444170
+
+
 # Creating a New Language
 
 To create a new language, all one needs is a text editor.
