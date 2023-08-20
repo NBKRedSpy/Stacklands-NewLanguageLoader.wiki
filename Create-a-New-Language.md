@@ -3,10 +3,10 @@
 To create a new language, all one needs is a text editor.
 
 ## Setup
-Subscribe to the ``Stacklands New Language Loader`` mod on the Steam Workshop.  **todo: Add the steam workshop link**
-Download the template at **TODO: insert release zip for template**
+Subscribe to the ``Stacklands New Language Loader`` mod on the Steam Workshop.  https://steamcommunity.com/sharedfiles/filedetails/?id=3022323444
+Download the TestLanguage.zip template on the releases page:  https://github.com/NBKRedSpy/Stacklands-NewLanguageLoader/releases
 
-**Important** When using the template files below, make sure to replace "Test Language" in the templates.
+**Important** When using the template files below, make sure to replace "Test Language" in the templates and rename the folder.
 
 # Extract Template
 
