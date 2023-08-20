@@ -1,7 +1,7 @@
 Welcome to the Stacklands-NewLanguageLoader wiki!
 
 # Creating a New Language
-To create a new language, follow the tutorial [Creating a New Language](Create-a-New-Language.md)
+To create a new language, follow the tutorial [Creating a New Language](Create-a-New-Language)
 
 # First Version Font Limitations
 Currently the first pass of this mod does not support custom fonts, which may be required for some languages.
