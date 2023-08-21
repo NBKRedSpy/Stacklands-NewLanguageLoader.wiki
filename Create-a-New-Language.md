@@ -1,11 +1,8 @@
 
-# State of this Document
-This documentation is in progress.  Much of the info is included, but the contents are in draft status and also has some gaps. Feel free to join the Discord modding channel to ask me for help during this short period.
+# Questions
+If you have any questions about creating new languages, I can be found on the Stacklands Modding Discord at https://discord.com/channels/366954835448430592/985852934212444170 
 
 I'm NBK_RedSpy on that channel.
-
-https://discord.com/channels/366954835448430592/985852934212444170
-
 
 # Font Note
 The game's default font has some symbols from various languages, but may not include symbols your language requires.  My recommendation would be to create the mod as listed below, but only translate the label_back and label_quit entries, using some of the special symbols the target language may require.
