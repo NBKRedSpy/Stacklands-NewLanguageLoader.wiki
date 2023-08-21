@@ -5,11 +5,15 @@ If you have any questions about creating new languages, I can be found on the St
 I'm NBK_RedSpy on that channel.
 
 # Font Note
-The game's default font has some symbols from various languages, but may not include symbols your language requires.  My recommendation would be to create the mod as listed below, but only translate the label_back and label_quit entries, using some of the special symbols the target language may require.
+The game's default font has symbols/characters that are needed for many languages.  However, there may be symbols from languages that are not included. 
+ Missing symbols will be displayed as rectangles that are character sized.
 
-When testing the mod, the quit label is at the bottom of the main menu and the back button is on most sub menus.
+A future version this mod will support language specific fonts.
 
-A future version of this mod will hopefully be able to support custom fonts.
+### Testing for Symbol Compatibility
+To test if the target language is compatible with the default font, create the mod as listed below, but only translate the ``label_back`` and ``label_quit`` entries using symbols that are unique to the target language.
+
+When running the mod, the quit label is at the bottom of the main menu and the back button is on most sub menus.
 
 # Creating a New Language
 
@@ -53,7 +57,7 @@ Contents Example:
 Change the ``ColumnLanguageName`` to the name of the language in English.
 This will be the "English" version of the name shown in the language options, as well as the column for the translated text in the localization.tsv.
 
-For the ``UnityLanguage``, use the language name that matches in the SystemLanguage page found [here](https://docs.unity3d.com/ScriptReference/SystemLanguage.html)
+For the ``UnityLanguage``, use the language name that matches in the SystemLanguage page found [here](https://docs.unity3d.com/ScriptReference/SystemLanguage.html).
 If the language is not in that list, use "Unknown".
 
 If the ``UnityLanguage`` is set, it allows the game to default to the computer's language.  Otherwise, the user will need to manually set the language in the game's options.
@@ -76,7 +80,7 @@ Example:
 
 This is the mod information file for Stacklands.
 
-``name``:  Change to the name of the mod as will be shown in the mod list.
+``name``:  Change to the name of the mod.  This is displayed as the name in the mod list.
 ``id``: Change to a unique id for the mod.  For example, ``YourSteamName.ItalianLanguage``.  Make sure the id is unique.  If someone else creates a mod with the same id, the mods will not load if both are installed.
 ``version``: The version number shown in the Mod's details.  Increment when a new version is uploaded.
 ``dependencies``: This must include Stacklands_NewLanguageLoader as shown above.
