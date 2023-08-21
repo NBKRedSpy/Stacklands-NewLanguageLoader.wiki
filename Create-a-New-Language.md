@@ -55,7 +55,7 @@ Contents Example:
 ```
 
 Change the ``ColumnLanguageName`` to the name of the language in English.
-This will be the "English" version of the name shown in the language options, as well as the column for the translated text in the localization.tsv.
+This will be the "English" version of the name shown in the language options as well as the column for the translated text in the localization.tsv.
 
 For the ``UnityLanguage``, use the language name that matches in the SystemLanguage page found [here](https://docs.unity3d.com/ScriptReference/SystemLanguage.html).
 If the language is not in that list, use "Unknown".
