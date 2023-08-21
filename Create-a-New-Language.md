@@ -7,29 +7,36 @@ I'm NBK_RedSpy on that channel.
 https://discord.com/channels/366954835448430592/985852934212444170
 
 
+# Font Note
+The game's default font has some symbols from various languages, but may not include symbols your language requires.  My recommendation would be to create the mod as listed below, but only translate the label_back and label_quit entries, using some of the special symbols the target language may require.
+
+When testing the mod, the quit label is at the bottom of the main menu and the back button is on most sub menus.
+
+A future version of this mod will hopefully be able to support custom fonts.
+
 # Creating a New Language
 
-To create a new language, all one needs is a text editor.
+To create a new language, only a text editor is needed. However, it is easier to edit the Tab Separated localization.tsv with a spread sheet program such as Google Sheets, Libre Office, Excel, etc.
 
 ## Setup
-Subscribe to the ``Stacklands New Language Loader`` mod on the Steam Workshop.  [Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3022323444)
+Subscribe to the ``Stacklands Language Loader`` mod on the Steam Workshop.  [Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3022323444)
 
-Download the TestLanguage.zip template on the [releases](https://github.com/NBKRedSpy/Stacklands-NewLanguageLoader/releases) page.
+Download the ``TestLanguage.zip`` template on the [releases](https://github.com/NBKRedSpy/Stacklands-NewLanguageLoader/releases) page.
 
-**Important** When using the template files below, make sure to replace "Test Language" in the templates and rename the folder.
+**Important:** When using the template files, make sure to replace "Test Language" in the templates and rename the folder.  This will be described in the sections below.
 
 # Extract Template
 
-Extract that TestLanguage.zip into a directory and rename the TestLanguage folder to the new language's name.  For example, KlingonLanguage
+Extract that ``TestLanguage.zip`` into a directory and rename the TestLanguage folder to the new language's name.  For example, KlingonLanguage.  
 
 There will be the following files in the folder:
 
 
 |File|Description|
 |--|--|
-add-language-info.json|Defines the language info such as name
-localization.tsv|Contains all the translated text
-manifest.json|The Stacklands' mod manifest (same as regular mods)
+add-language-info.json|Defines the language info such as name.
+localization.tsv|Contains all the translated text.
+manifest.json|The Stacklands' mod manifest (same format as regular mods).
 Icon.png|The icon that will be shown on the Steam Workshop for the mod.
 
 
@@ -64,7 +71,6 @@ Example:
     "name": "Test Language",
     "id": "Test_Language",
     "version": "1.0.0",
-    "description": "Test Language",
     "dependencies": [
         "Stacklands_NewLanguageLoader"
     ]
@@ -74,21 +80,13 @@ Example:
 This is the mod information file for Stacklands.
 
 ``name``:  Change to the name of the mod as will be shown in the mod list.
-``id``: Change to a unique id for the mod.  For example, ``MySteamName.ItalianLanguage``.
-``description``: The description text shown in the mod menu.
+``id``: Change to a unique id for the mod.  For example, ``YourSteamName.ItalianLanguage``.  Make sure the id is unique.  If someone else creates a mod with the same id, the mods will not load if both are installed.
+``version``: The version number shown in the Mod's details.  Increment when a new version is uploaded.
 ``dependencies``: This must include Stacklands_NewLanguageLoader as shown above.
 
-![Dump options](media/DumpLocalizations.png)
-
 ## icon.png
-This is the icon that will be shown on the Steam Workshop page.  There is a default icon, but it can be changed to be any icon.  It just needs to be a png or jpg, and is generally 512x512 or 1024x1024 in size.
+This is the icon that will be shown on the Steam Workshop page.  There is a default icon, but it can be changed to be any icon.  It just needs to be a icon.png or icon.jpg, and is generally 512x512 or 1024x1024 in size.
 
-
-## Experience with localization.tsv
-If you are already familiar with the localization.tsv format, the languages use the same format.
-Just have a term column and a language column with the same text as defined by ``ColumnLanguageName``, which was set in the ``add-language-info.json`` 
-
-Skip to the [Translation Terms List](#translation-terms-list) section to get the full list of terms to translate.
 
 ## localization.tsv
 
@@ -96,30 +94,30 @@ The format of the localization.tsv file is described here:
 
 https://modding.stacklands.co/en/latest/guides/localization.html
 
-The difference is that this mod's localization.tsv file should contain only two columns:  "Term", and a column with the name of the language ``ColumnLanguageName``, which was set in the ``add-language-info.json``.
+The difference is that this mod's localization.tsv file should contain only two columns:  "Term", and a column name specified in  ``ColumnLanguageName``, which was set in the ``add-language-info.json``.
 
-Ignore the part of the documentation which talks about using the file.  The localization.tsv file only needs to be present in your mod's folder, and the Stacklands New Language Loader will handle adding it to the game automatically.
+Ignore the part of the documentation which talks about using the file.  The localization.tsv file only needs to be present in your mod's folder.  The Stacklands New Language Loader will handle adding it to the game.
 
 Example:
 ```
 Term	Test Language
 label_quit	😎 Quit 😎
+label_back	😎 Back 😎
 ```
 
 ### Tabs vs Spaces
-*Important*: If using a text editor to create the file instead of a spreadsheet, make sure the there are tabs between columns.  For example, if using Visual Studio Code, pressing tab will write out four spaces instead of a tab character.
+*Important*: If using a text editor to create the file instead of a spreadsheet, make sure the there are tabs between columns and not spaces.  For example, if using Visual Studio Code, pressing tab will write out four spaces instead of a tab character.
 
 ## Translation Terms List
 
-To get the full list of terms to translate, the Stacklands New Language Loader has the ability to save all translations to a lang.tsv file.
+To get the full list of terms to translate, the Stacklands New Language Loader has the ability to save all of the game's default translations to a lang.tsv file.
 
 To enable, go to the game's main menu and navigate to Mods -> Stacklands New Language Loader.
 
-Click the ``Dump Game's Localizations`` entry to turn it on.
+Click the ``Dump Game's Localizations`` entry to turn it on.  When returning to the previous menu, the game will automatically restart.
 
-The next time the game is loaded, a lang.tsv file will be created in the "Stacklands New Language Loader" folder.
-
-**todo: add the steam folder path**
+The next time the game is loaded, a lang.tsv file will be created in the "Stacklands New Language Loader" folder.  The easiest way to find the folder is in the mod's details screen.
+Go to the main menu -> Mods -> Stacklands New Language Loader.  At the bottom of the page is the "Open Folder" button.  Clicking the button will open the mod's folder which will contain the lang.tsv file.
 
 ![Alt text](media/DumpLocalizations.png)
 
@@ -134,6 +132,8 @@ The contents of the lang.tsv term column should be added to your localization.ts
 
 Do not copy any other columns from the lang.tsv file into your localization.tsv file.
 
+## Fallback Note
+When running the game, any term that is not translated will try to use the game's English version of text if it is available.  This includes mods which have a localization.tsv.
 
 ### Special Values
 Use the # character to add a new line to the text.  
@@ -148,6 +148,16 @@ Write the translated text to your localization.tsv file's second column.  (Ex: T
 Repeat for all rows.
 
 # Testing
+To test the mod, copy your mod's folder to Stacklands mod testing folder.  On Windows, the folder is at ``%localappdata%low\sokpop\Stacklands\Mods``.
+
+When running the game, your mod should be listed in the Mods screen.  Select your language by going to the main menu -> options -> language.  Your language should be in the list.  Select the language.  If you have translated the ```label_back``` term, then the back button at the bottom of the screen should have changed to your mod's translated text.
+
+The game will remember your language selection the next time the game is run.
+
+To test cards, start or continue a game and open the Debug Menu by pressing K, O, and F1 at the same time.  There will be a Cards tab in the dialog.  You can click on a card to spawn it on the board.  However, the card list should already reflect any card names your mod has translated.
 
 # Uploading to Steam Workshop
+When testing is completed, you can now upload the mod to the Steam Workshop.
+Follow the Stacklands modding wiki entry for uploading found here https://modding.stacklands.co/en/latest/guides/publishing.html
+
 
