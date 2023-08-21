@@ -106,7 +106,7 @@ label_quit	😎 Quit 😎
 label_back	😎 Back 😎
 ```
 
-### Tabs vs Spaces
+#### Tabs vs Spaces
 *Important*: If using a text editor to create the file instead of a spreadsheet, make sure the there are tabs between columns and not spaces.  For example, if using Visual Studio Code, pressing tab will write out four spaces instead of a tab character.
 
 ## Translation Terms List
@@ -115,12 +115,13 @@ To get the full list of terms to translate, the Stacklands New Language Loader h
 
 To enable, go to the game's main menu and navigate to Mods -> Stacklands New Language Loader.
 
+![Alt text](media/DumpLocalizations.png)
+
 Click the ``Dump Game's Localizations`` entry to turn it on.  When returning to the previous menu, the game will automatically restart.
 
 The next time the game is loaded, a lang.tsv file will be created in the "Stacklands New Language Loader" folder.  The easiest way to find the folder is in the mod's details screen.
-Go to the main menu -> Mods -> Stacklands New Language Loader.  At the bottom of the page is the "Open Folder" button.  Clicking the button will open the mod's folder which will contain the lang.tsv file.
+Go to the main menu -> Mods -> Stacklands New Language Loader.  At the bottom of the screen is the "Open Folder" button.  Clicking the button will open the mod's folder which will contain the lang.tsv file.
 
-![Alt text](media/DumpLocalizations.png)
 
 Example:
 ```
@@ -129,12 +130,12 @@ card_animal_pen_description		Can hold 5 Animals	Hier kunnen 5 Dieren in	Peut acc
 card_animal_pen_name		Animal Pen	Dierenverblijf	Enclos
 ```
 
-The contents of the lang.tsv term column should be added to your localization.tsv file.  Put the translations in your file's second column.
+The contents of the lang.tsv's `Term`` column should be added to your localization.tsv file.  Put the translated text for the new language in the second column.
 
 Do not copy any other columns from the lang.tsv file into your localization.tsv file.
 
-## Fallback Note
-When running the game, any term that is not translated will try to use the game's English version of text if it is available.  This includes mods which have a localization.tsv.
+### Short Translations
+It is not necessary to translate every line of text in the game, but it is helpful.  If a game's term is not in the localization.tsv file, the game will fallback to the English text.
 
 ### Special Values
 Use the # character to add a new line to the text.  
@@ -166,3 +167,7 @@ After uploading, make sure to add the Stacklands Language Loader as a dependency
 
 ![Mod's Steam dependency screen shot](media/steam-dependency.png)
 
+# Translating other Mods
+It is possible include translated text for other mods.  If the other mod has a localization.tsv, add the key from their mod to your localization.tsv and add a translation.  If the other mod is not loaded or is missing, the extra localization.tsv entries will simply be ignored and will not affect the game.
+
+It is preferable to request the author of the mod to add a translation to their mod.  This will not affect their mod since language columns that are not used are ignored by the game.
