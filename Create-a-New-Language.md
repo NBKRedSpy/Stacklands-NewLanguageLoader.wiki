@@ -160,4 +160,8 @@ To test cards, start or continue a game and open the Debug Menu by pressing K, O
 When testing is completed, you can now upload the mod to the Steam Workshop.
 Follow the Stacklands modding wiki entry for uploading found here https://modding.stacklands.co/en/latest/guides/publishing.html
 
+After uploading, make sure to add the Stacklands Language Loader as a dependency.  It will be on your mod's page, on the lower right:
+
+
+![Mod's Steam dependency screen shot](media/steam-dependency.png)
 
