@@ -1,6 +1,6 @@
 
 # Questions
-If you have any questions about creating new languages, I can be found on the Stacklands Modding Discord at https://discord.com/channels/366954835448430592/985852934212444170 
+If you have any questions about creating new languages, I can be found on the Stacklands modding channnel  (#stacklands-modding) at https://discord.gg/mXmSncG7 
 
 I'm NBK_RedSpy on that channel.
 
