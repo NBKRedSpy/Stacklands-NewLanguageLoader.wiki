@@ -4,16 +4,13 @@ If you have any questions about creating new languages, I can be found on the St
 
 I'm NBK_RedSpy on that channel.
 
-# Font Note
-The game's default font has symbols/characters that are needed for many languages.  However, there may be symbols from languages that are not included. 
- Missing symbols will be displayed as rectangles that are character sized.
+# Character/Symbol Notes
+The game's default font supports many non English characters/symbols, but there may be some missing for certain languages.
 
-A future version this mod will support language specific fonts.
+To quickly test if symbols are missing for the target language, go to the main menu's Cardopedia option.  In the search at the top, type or paste characters that are specific to the target language.  If the characters displayed are incorrect or appear as empty rectangles, a custom font will be needed.
 
-### Testing for Symbol Compatibility
-To test if the target language is compatible with the default font, create the mod as listed below, but only translate the ``label_back`` and ``label_quit`` entries using symbols that are unique to the target language.
-
-When running the mod, the quit label is at the bottom of the main menu and the back button is on most sub menus.
+This version of the mod does not support loading custom fonts, but the goal is for future versions to do so.
+If this impacts your translation, please let me know and I'll try to prioritize adding the font functionality.
 
 # Creating a New Language
 
