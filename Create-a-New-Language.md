@@ -1,3 +1,6 @@
+# Update
+The mod now supports using fonts to support various languages.  
+This documentation is in progress and should be up shortly.
 
 # Questions
 If you have any questions about creating new languages, I can be found on the Stacklands modding channnel  (#stacklands-modding) at https://discord.gg/mXmSncG7 
