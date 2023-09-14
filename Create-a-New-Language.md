@@ -1,22 +1,13 @@
-# Update
-The mod now supports using fonts to support various languages.  
-This documentation is in progress and should be up shortly.
-
 # Questions
 If you have any questions about creating new languages, I can be found on the Stacklands modding channnel  (#stacklands-modding) at https://discord.gg/mXmSncG7 
 
 I'm NBK_RedSpy on that channel.
 
-# Character/Symbol Notes
-The game's default font supports many non English characters/symbols, but there may be some missing for certain languages.
 
-To quickly test if symbols are missing for the target language, go to the main menu's Cardopedia option.  In the search at the top, type or paste characters that are specific to the target language.  If the characters displayed are incorrect or appear as empty rectangles, a custom font will be needed.
-
-This version of the mod does not support loading custom fonts, but the goal is for future versions to do so.
-If this impacts your translation, please let me know and I'll try to prioritize adding the font functionality.
+# Preface
+This document may be fairly long, but don't be discouraged.  The process is simply creating a couple of text files and (if necessary) importing a font.  
 
 # Creating a New Language
-
 To create a new language, only a text editor is needed. However, it is easier to edit the Tab Separated localization.tsv with a spread sheet program such as Google Sheets, Libre Office, Excel, etc.
 
 ## Setup
@@ -148,6 +139,23 @@ Some variables are used in the translated text.  For example, the text line may 
 Copy the term key from the first column and add to your localization.tsv file's first column.  (Ex:  card_animal_pen_name)
 Write the translated text to your localization.tsv file's second column.  (Ex: The translation for "Animal Pen")
 Repeat for all rows.
+
+# Custom Fonts
+The game's base font may already have the characters needed for a language to work in the game.  
+
+However, the characters for every language are not included.  
+
+It is recommended to translate the text first, then open the game and see if there are boxes instead of characters in the text.
+
+For example:
+
+![Example of text missing characters](media/MissingCharacters.png)
+
+In the image above, several of the characters are missing and show boxes instead.
+
+In this case, a font will need to be added to the mod.  
+
+See [Importing Fonts](CustomFont/importing-fonts.md)
 
 # Testing
 To test the mod, copy your mod's folder to Stacklands mod testing folder.  On Windows, the folder is at ``%localappdata%low\sokpop\Stacklands\Mods``.
