@@ -92,13 +92,13 @@ Todo:  how to get the list of characters for the font generation.
 Download and install Unity Hub from [here](https://unity.com/unity-hub).  
 The download button will be about half way down the page:
 
-![Unity Hub download Windows/Mac](./media/UnityHubDownload.png)
+![Unity Hub download Windows/Mac](./custom-font_media/UnityHubDownload.png)
 
 Run Unity Hub and sign into Unity.  Creating an account with a personal license is free.
 
 Install the editor when prompted.
 
-![Editor Install](./media/UnityEditorInstall.png)
+![Editor Install](./custom-font_media/UnityEditorInstall.png)
 
 This will take a while to download and install as it is several gigabytes.
 
@@ -115,7 +115,7 @@ Extract the file.
 ## Open Template
 Using Unity Hub, open the project.
 
-![Unity Hub Open Project](./media/UnityHubOpenProject.png)
+![Unity Hub Open Project](./custom-font_media/UnityHubOpenProject.png)
 
 Note that this can take several minutes to open the project the first time as Unity will install any additional packages it requires.
 
@@ -128,7 +128,7 @@ TODO:  Missing earlier steps.
 ## Add Font
 Copy the .ttf or .otf font file into the project's Assets/Font Folder.
 
-![](./media/FontDragDrop.png)
+![](./custom-font_media/FontDragDrop.png)
 
 
 ## Create Font
@@ -138,30 +138,30 @@ Copy the .ttf or .otf font file into the project's Assets/Font Folder.
 In the menu, go to Window -> TextMeshPro -> Font Asset Creator
 
 In the menu, 
-![](./media/FontAssetCreatorMenu.png)
+![](./custom-font_media/FontAssetCreatorMenu.png)
 
 
 The first time the window is opened there will be a window with two buttons.  Click on the "Import TMP Essentials" button.
 
-![](./media/ImportTmpEssentials.png)
+![](./custom-font_media/ImportTmpEssentials.png)
 
 
 After the Import is completed, close the window:
-![Alt text](media/FAC-CloseInstall.png)
+![Alt text](custom-font_media/FAC-CloseInstall.png)
 
 ### Font Asset Creator
 
 Select the font that was added to the project earlier.  The example image uses NotoSans.  
 *Important:* Make sure you select your font.  By default there will be other fonts listed such as LiberationSans and Legacy.
 
-![Alt text](media/AssetCreatorSourceFont.png)
+![Alt text](custom-font_media/AssetCreatorSourceFont.png)
 
 
 
 
 Change the Character Set to "Custom Characters"
 
-![Alt text](media/FAC-CustomCharacters.png)
+![Alt text](custom-font_media/FAC-CustomCharacters.png)
 
 
 
@@ -169,7 +169,7 @@ In the Custom Character List box, paste in all the characters that the translati
 
 It is recommended to also include the ASCII characters.
 
-![Alt text](media/FAC-CustomCharacterInput.png)
+![Alt text](custom-font_media/FAC-CustomCharacterInput.png)
 
 For reference, the ASCII characters are:
 
@@ -177,20 +177,20 @@ For reference, the ASCII characters are:
 
 Click the "Generate Font Atlas" button
 
-![Alt text](media/FAC-GenerateFontAtlas.png)
+![Alt text](custom-font_media/FAC-GenerateFontAtlas.png)
 
 
 
 Scroll down to the "Save" Button and click it:
 
-![Alt text](media/FAC-Save.png)
+![Alt text](custom-font_media/FAC-Save.png)
 
 When prompted, save the .asset file in the project's Asset/Bundle folder.  Add text to the end of the font to indicate the language it is for. For example in the image, ``-en`` was added to mean English.
 
 If the font name is not unique and another translation mod loads a font with the same name, the font will not be loaded.
 
 
-![Alt text](media/FAC-SaveAssetDirectory.png)
+![Alt text](custom-font_media/FAC-SaveAssetDirectory.png)
 
 Close the Font Asset Creator window.
 
@@ -198,12 +198,12 @@ Navigate to the Project's Assets/Bundle folder and click on the newly created Fo
 
 *Important:* Ensure the file with the blue ``F`` is selected, not the ``Aa`` entry.
 
-![Alt text](media/AB-FontClick.png)
+![Alt text](custom-font_media/AB-FontClick.png)
 
 
 On the far right, there will be an AssetBundle drop down.  Click on the drop down.
 
-![Alt text](media/AB-Dropdown.png)
+![Alt text](custom-font_media/AB-Dropdown.png)
 
 Click New...
 
@@ -211,25 +211,25 @@ Click New...
 
 In the text box, type ``font``
 
-![Alt text](media/AB-BundleNameCreation.png)
+![Alt text](custom-font_media/AB-BundleNameCreation.png)
 
 In the menu, go to Assets -> Create Asset Bundles
 
-![Alt text](media/AB-CreateAssetBundles.png)
+![Alt text](custom-font_media/AB-CreateAssetBundles.png)
 
 
 After the process is completed, go to the Bundle directory and click on the ``font`` file that has lines in the icon.
 
-![Alt text](media/B-font-meta.png)
+![Alt text](custom-font_media/B-font-meta.png)
 
 On the right will be an asset list.  Copy the ``Assets/Font/*`` text.  This will be used in the mod's config later.
 
-![Alt text](media/B-FontPath-meta.png)
+![Alt text](custom-font_media/B-FontPath-meta.png)
 
 
 In the Assets > Bundle window, right click the window and go to Show in Explorer:
 
-![Alt text](media/B-Explorer.png)
+![Alt text](custom-font_media/B-Explorer.png)
 
 Navigate to the Assets/Bundle directory and copy the ``font`` file to your mod's directory.  The ``font.meta`` is not needed.
 
@@ -245,7 +245,7 @@ The ``FontBundleFile`` will be set to ``font`` file that was copied earlier, lik
 "FontBundleFile":  "font"
 ```
 
-![Alt text](media/AL-Add-font-info.png)
+![Alt text](custom-font_media/AL-Add-font-info.png)
 
 
 
@@ -259,7 +259,7 @@ Once the game is rebooted, check the menus and Card-o-pedia to see if there is a
 
 For example:
 
-![Alt text](media/G-MissingCharacters.png)
+![Alt text](custom-font_media/G-MissingCharacters.png)
 
 To fully test, start or continue a game, and enter the debug menu.  The shortcut is K+O+F1 all at the same time.  Go to the Cards list and verify all text is correct.  That menu will also allow unlocking all cards in the Card-o-pedia, which can also be checked.
 
