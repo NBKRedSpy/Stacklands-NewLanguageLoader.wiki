@@ -92,13 +92,13 @@ Todo:  how to get the list of characters for the font generation.
 Download and install Unity Hub from [here](https://unity.com/unity-hub).  
 The download button will be about half way down the page:
 
-![Unity Hub download Windows/Mac](./custom-font_media/UnityHubDownload.png)
+![Unity Hub download Windows/Mac](/CustomFont/custom-font_media/UnityHubDownload.png)
 
 Run Unity Hub and sign into Unity.  Creating an account with a personal license is free.
 
 Install the editor when prompted.
 
-![Editor Install](./custom-font_media/UnityEditorInstall.png)
+![Editor Install](/CustomFont/custom-font_media/UnityEditorInstall.png)
 
 This will take a while to download and install as it is several gigabytes.
 
@@ -115,7 +115,7 @@ Extract the file.
 ## Open Template
 Using Unity Hub, open the project.
 
-![Unity Hub Open Project](./custom-font_media/UnityHubOpenProject.png)
+![Unity Hub Open Project](/CustomFont/custom-font_media/UnityHubOpenProject.png)
 
 Note that this can take several minutes to open the project the first time as Unity will install any additional packages it requires.
 
@@ -128,7 +128,7 @@ TODO:  Missing earlier steps.
 ## Add Font
 Copy the .ttf or .otf font file into the project's Assets/Font Folder.
 
-![](./custom-font_media/FontDragDrop.png)
+![](/CustomFont/custom-font_media/FontDragDrop.png)
 
 
 ## Create Font
@@ -138,12 +138,12 @@ Copy the .ttf or .otf font file into the project's Assets/Font Folder.
 In the menu, go to Window -> TextMeshPro -> Font Asset Creator
 
 In the menu, 
-![](./custom-font_media/FontAssetCreatorMenu.png)
+![](/CustomFont/custom-font_media/FontAssetCreatorMenu.png)
 
 
 The first time the window is opened there will be a window with two buttons.  Click on the "Import TMP Essentials" button.
 
-![](./custom-font_media/ImportTmpEssentials.png)
+![](/CustomFont/custom-font_media/ImportTmpEssentials.png)
 
 
 After the Import is completed, close the window:
