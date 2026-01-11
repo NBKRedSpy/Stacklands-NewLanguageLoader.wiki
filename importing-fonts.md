@@ -107,7 +107,7 @@ TODO:  Can you cancel the VS install?
 
 ## Font Template
 
-Download the Font Project Template from here.  TODO:  Github link.
+Download the Font Project Template from https://github.com/NBKRedSpy/UnityFontTemplate/tree/master
 
 Extract the file.
 
