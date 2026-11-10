@@ -155,7 +155,7 @@ In the image above, several of the characters are missing and show boxes instead
 
 In this case, a font will need to be added to the mod.  
 
-See [Importing Fonts](CustomFont/importing-fonts.md)
+See [Importing Fonts](../importing-fonts)
 
 # Testing
 To test the mod, copy your mod's folder to Stacklands mod testing folder.  On Windows, the folder is at ``%localappdata%low\sokpop\Stacklands\Mods``.
